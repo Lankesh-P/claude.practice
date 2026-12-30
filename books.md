@@ -1,3 +1,3 @@
--Egoistic Men Die OF Ego
+-Egoistic Men Always Win No Matter What. 
 -Everything Men know about Women
 -God
