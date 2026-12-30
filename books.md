@@ -1,3 +1,3 @@
--Egoistic Men Always Win No Matter What. 
+-Egoistic.
 -Everything Men know about Women
 -God
