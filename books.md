@@ -1,3 +1,3 @@
--Egoistic
+-Egoistic Men Die OF Ego
 -Everything Men know about Women
 -God
